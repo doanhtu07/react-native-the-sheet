@@ -75,7 +75,7 @@
     "@types/react": "~19.3.0",
     "del-cli": "^8.0.1",
     "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-ft-flow": "^3.0.11",
     "eslint-plugin-prettier": "^5.5.7",
     "jest": "^30.5.2",
