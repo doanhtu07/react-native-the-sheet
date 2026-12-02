@@ -17,3 +17,23 @@ patchedDependencies:
   react-native-reanimated@4.7.1: patches/react-native-reanimated@4.7.1.patch
 
 minimumReleaseAgeExclude:
+  - expo@58.1.1
+  - expo-router@58.0.34
+  - '@expo/cli@58.1.23'
+  - '@expo/metro-config@58.0.25'
+  - '@expo/metro-file-map@58.0.8'
+  - '@expo/router-server@58.0.25'
+  - '@noxcturnal/noxcturnal-darwin-arm64@0.2.2'
+  - '@noxcturnal/noxcturnal-darwin-x64@0.2.2'
+  - '@noxcturnal/noxcturnal-linux-arm64-gnu@0.2.2'
+  - '@noxcturnal/noxcturnal-linux-arm64-musl@0.2.2'
+  - '@noxcturnal/noxcturnal-linux-x64-gnu@0.2.2'
+  - '@noxcturnal/noxcturnal-linux-x64-musl@0.2.2'
+  - '@noxcturnal/noxcturnal-win32-arm64-msvc@0.2.2'
+  - '@noxcturnal/noxcturnal-win32-x64-msvc@0.2.2'
+  - babel-preset-expo@58.0.28
+  - expo-file-system@58.0.16
+  - expo-modules-core@58.2.1
+  - expo-server@58.1.1
+  - noxcturnal@0.2.2
+  - '@expo/metro-runtime@58.0.18'
