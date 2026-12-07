@@ -9,7 +9,7 @@ Then, you can install the corresponding version of our library
 For example, if you are using Reanimated v3, you would install v1 of our library like this:
 
 ```bash
-npm install @the-sheet/the-sheet@1.1.0
+npm install @the-sheet/the-sheet@1
 ```
 
 Required peer dependencies for the-sheet 2.x (Reanimated 4):
@@ -42,12 +42,6 @@ Sheet 2.x was developed with Gesture Handler 2; just recently, the example app i
 `react-native-keyboard-controller` with `@the-sheet/keyboard-controller`: Install if you want to use `BottomSheetInlineKeyboardExpander` for inputs inside a footer/composer pinned at the bottom of the sheet (e.g. chat composer)
 
 - [BottomSheetInlineKeyboardExpander](../apis/bottom-sheet-inline-keyboard-expander.md)
-
-### 🧪 Experimental
-
-While the library is stable enough for use, it is currently in a rapid experimentation phase regarding its API
-
-- I recommend pinning a specific version for your projects
 
 ## Sample code snippet
 
