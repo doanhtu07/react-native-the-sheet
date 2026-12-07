@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, type RefObject } from 'react'
 import { useBottomSheet } from '../bottom-sheet-provider'
 import { useAnimatedReaction, type SharedValue } from 'react-native-reanimated'
-import { runOnJS } from 'react-native-worklets'
+import { runOnJS, runOnUI } from 'react-native-worklets'
 
 type Props = {
   scrollViewId: string
@@ -43,9 +43,15 @@ export const useBottomSheetClaimScrollViewRef = ({
   // Effect: Unmount - Remove from active set
   useEffect(() => {
     return () => {
-      const activeIds = { ...activeScrollViewIds.value }
-      delete activeIds[scrollViewId]
-      activeScrollViewIds.value = activeIds
+      // Run on the UI thread so removal is ordered with the claim reaction,
+      // which also mutates activeScrollViewIds on the UI thread.
+      runOnUI(() => {
+        'worklet'
+
+        const activeIds = { ...activeScrollViewIds.value }
+        delete activeIds[scrollViewId]
+        activeScrollViewIds.value = activeIds
+      })()
     }
   }, [activeScrollViewIds, scrollViewId])
 

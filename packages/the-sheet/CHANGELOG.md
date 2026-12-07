@@ -1,5 +1,11 @@
 # @the-sheet/the-sheet
 
+## 2.1.3
+
+### Patch Changes
+
+- Fix a crash ("2 active scroll views") when a scroll view unmounts while the sheet stays open. The unmount cleanup now removes the scroll view id on the UI thread, so it is ordered with the claim reaction instead of racing it.
+
 ## 2.1.2
 
 ### Patch Changes

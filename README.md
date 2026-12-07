@@ -54,12 +54,12 @@ The library relies on a few core dependencies:
 
 ## NPM packages
 
-- Embedded Stack Navigator: [https://www.npmjs.com/package/@the-sheet/embedded-stack-navigator/v/2.1.0](https://www.npmjs.com/package/@the-sheet/embedded-stack-navigator/v/2.1.0)
-- Flash List V1: [https://www.npmjs.com/package/@the-sheet/flash-list/v/2.1.0](https://www.npmjs.com/package/@the-sheet/flash-list/v/2.1.0)
-- Flash List V2: [https://www.npmjs.com/package/@the-sheet/flash-list-v2/v/2.1.0](https://www.npmjs.com/package/@the-sheet/flash-list-v2/v/2.1.0)
-- Keyboard Controller: [https://www.npmjs.com/package/@the-sheet/keyboard-controller/v/2.1.0](https://www.npmjs.com/package/@the-sheet/keyboard-controller/v/2.1.0)
-- Universe Portal: [https://www.npmjs.com/package/@the-sheet/universe-portal/v/2.1.0](https://www.npmjs.com/package/@the-sheet/universe-portal/v/2.1.0)
-- The Sheet: [https://www.npmjs.com/package/@the-sheet/the-sheet/v/2.1.0](https://www.npmjs.com/package/@the-sheet/the-sheet/v/2.1.0)
+- Embedded Stack Navigator: [https://www.npmjs.com/package/@the-sheet/embedded-stack-navigator](https://www.npmjs.com/package/@the-sheet/embedded-stack-navigator)
+- Flash List V1: [https://www.npmjs.com/package/@the-sheet/flash-list](https://www.npmjs.com/package/@the-sheet/flash-list)
+- Flash List V2: [https://www.npmjs.com/package/@the-sheet/flash-list-v2](https://www.npmjs.com/package/@the-sheet/flash-list-v2)
+- Keyboard Controller: [https://www.npmjs.com/package/@the-sheet/keyboard-controller](https://www.npmjs.com/package/@the-sheet/keyboard-controller)
+- Universe Portal: [https://www.npmjs.com/package/@the-sheet/universe-portal](https://www.npmjs.com/package/@the-sheet/universe-portal)
+- The Sheet: [https://www.npmjs.com/package/@the-sheet/the-sheet](https://www.npmjs.com/package/@the-sheet/the-sheet)
 
 ## Mental model
 
