@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@faker-js/faker": "^10.6.0",
-    "@react-native-vector-icons/ant-design": "^14.0.0",
+    "@react-native-vector-icons/ant-design": "^14.0.2",
     "@react-native-vector-icons/material-design-icons": "^14.0.0",
     "@shopify/flash-list": "2.3.2",
     "@the-sheet/embedded-stack-navigator": "workspace:*",
