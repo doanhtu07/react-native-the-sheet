@@ -88,7 +88,7 @@
     "react-native-reanimated": "4.7.1",
     "react-native-worklets": "0.13.0",
     "turbo": "^2.11.13",
-    "typescript": "~6.0.3"
+    "typescript": "~7.1.2"
   },
   "peerDependencies": {
     "@shopify/flash-list": "^1.0.0",
